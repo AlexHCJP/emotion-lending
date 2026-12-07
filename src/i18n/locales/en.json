@@ -108,7 +108,7 @@
   "privacyPolicy": {
     "meta": {
       "title": "Palira Privacy Policy",
-      "description": "Palira collects nothing: no account, no servers, every entry stays on your iPhone."
+      "description": "Palira has no account and no servers: entries stay on your iPhone, and the app sends only anonymous usage statistics."
     },
     "title": "Privacy Policy",
     "updated": "Effective {date}",
@@ -116,7 +116,7 @@
       {
         "h": "In short",
         "p": [
-          "Palira does not collect or share your data. The app has no account and no servers: everything you record is stored only on your iPhone."
+          "Palira does not collect or share your entries. The app has no account and no servers: entries and notes are stored only on your iPhone. To improve the app we receive anonymous usage statistics through AppMetrica."
         ]
       },
       {
@@ -132,9 +132,16 @@
       {
         "h": "What we don't do",
         "list": [
-          "We don't collect or store your data on our servers.",
+          "We don't collect or store your entries or notes.",
           "We don't sell or share data with third parties.",
           "We don't show ads or use advertising trackers."
+        ]
+      },
+      {
+        "h": "Analytics",
+        "p": [
+          "The app sends anonymous statistics to AppMetrica (YANDEX LLC): which screens are opened, which actions are taken (for example, “entry created”), crash reports, the device model and system version.",
+          "The contents of entries, feelings, notes and the passcode are never included. Location is not collected. The data is not linked to your name or email."
         ]
       },
       {
