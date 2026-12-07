@@ -1,0 +1,69 @@
+---
+import Layout from './Layout.astro';
+import { messagesFor, type Locale } from '../i18n';
+import { links } from '../links';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const m = messagesFor(locale).support;
+const mailto = `mailto:${links.email}?subject=${encodeURIComponent(m.mailSubject)}`;
+---
+
+<Layout locale={locale} page="/support" title={m.meta.title} description={m.meta.description}>
+  <main class="wrap support">
+    <div class="side">
+      <h1 class="h up">{m.title}</h1>
+      <p class="lead up d1">{m.lead}</p>
+      <div class="card up d2">
+        <div class="label">{m.emailLabel}</div>
+        <div class="mail">{links.email}</div>
+        <a href={mailto} class="write">{m.write}</a>
+      </div>
+      <span class="blob" aria-hidden="true" />
+    </div>
+    <div class="faq up d3">
+      <h2 class="h">{m.faqTitle}</h2>
+      {m.faq.map((item: { q: string; a: string }, i: number) => (
+        <details open={i === 0}><summary>{item.q}</summary><p>{item.a}</p></details>
+      ))}
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .support { display: grid; grid-template-columns: 440px 1fr; gap: 80px; align-items: start; padding-block: 72px 140px; }
+  .side { position: relative; }
+  h1 { font-size: clamp(44px, 4.4vw, 64px); letter-spacing: -1.5px; }
+  .lead { font-size: 19px; line-height: 1.5; font-weight: 600; color: var(--sub); margin: 20px 0 36px; }
+  .card { background: var(--card); border-radius: 28px; padding: 28px; display: grid; gap: 18px; }
+  .label { font-size: 13px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); }
+  .mail { font-weight: 800; font-size: 20px; overflow-wrap: anywhere; }
+  .write {
+    display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 16px;
+    background: var(--ink); color: #fff; font-weight: 800; font-size: 16px;
+    transition: translate 160ms, box-shadow 160ms, scale 160ms;
+  }
+  .write:hover { translate: 0 -2px; box-shadow: 0 12px 24px rgb(27 21 48 / 0.22); }
+  .write:active { scale: 0.97; }
+  .blob {
+    position: absolute; right: 10px; top: -10px; width: 56px; height: 56px; border-radius: 50%;
+    background: var(--yellow); animation-delay: 200ms, 1000ms;
+  }
+
+  .faq { display: grid; gap: 14px; }
+  .faq h2 { font-size: 28px; letter-spacing: -0.6px; margin-bottom: 10px; }
+  details { background: var(--card); border-radius: 24px; padding: 22px 28px; box-shadow: 0 1px 0 var(--line); }
+  summary {
+    list-style: none; cursor: pointer; font-weight: 800; font-size: 18px;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-family: var(--display); font-size: 22px; color: var(--violet); transition: rotate 200ms; }
+  details[open] summary::after { rotate: 45deg; }
+  details p { margin-top: 12px; font-size: 16px; line-height: 1.6; color: var(--sub); }
+
+  @media (max-width: 960px) {
+    .support { grid-template-columns: 1fr; gap: 56px; padding-block: 40px 88px; }
+    details { padding: 18px 22px; }
+  }
+</style>

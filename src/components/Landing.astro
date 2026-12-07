@@ -1,0 +1,153 @@
+---
+import Layout from './Layout.astro';
+import Logo from './Logo.astro';
+import Phone from './Phone.astro';
+import StoreButton from './StoreButton.astro';
+import { messagesFor, useT, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = useT(locale);
+const m = messagesFor(locale);
+
+// Hero decorations, placed in the 700px art box as in the design.
+const blobs = [
+  { x: 40, y: 120, size: 120, radius: '50%', color: 'var(--yellow)' },
+  { x: 560, y: 60, size: 76, radius: '26px', color: 'var(--pink)' },
+  { x: 600, y: 560, size: 96, radius: '50%', color: 'var(--teal)' },
+  { x: 10, y: 580, size: 64, radius: '22px', color: 'var(--violet)' },
+];
+const shots = ['create', 'stats', 'profile'];
+const dots = ['var(--yellow)', 'var(--teal)', 'var(--pink)'];
+---
+
+<Layout locale={locale} title={m.meta.title} description={m.meta.description}>
+  <main>
+    <section class="wrap hero">
+      <div class="copy">
+        <h1 class="h up">{t('hero.title')}</h1>
+        <p class="lead up d1">{t('hero.lead')}</p>
+        <div class="up d2"><StoreButton locale={locale} /></div>
+      </div>
+      <div class="art">
+        {blobs.map((b, i) => (
+          <span class="blob" aria-hidden="true" style={`left:${b.x}px;top:${b.y}px;width:${b.size}px;height:${b.size}px;border-radius:${b.radius};background:${b.color};animation-delay:${i * 120}ms,${800 + i * 120}ms`} />
+        ))}
+        <div class="float shot-a"><Phone src="/screens/home.webp" alt={t('hero.shotHome')} width={265} eager /></div>
+        <div class="float2 shot-b"><Phone src="/screens/calendar.webp" alt={t('hero.shotCalendar')} width={265} eager /></div>
+      </div>
+    </section>
+
+    <section id="features" class="wrap features">
+      <h2 class="h" data-reveal>{t('features.title')}</h2>
+      <div class="grid">
+        {m.features.items.map((f: { t: string; d: string; alt: string }, i: number) => (
+          <article data-reveal style={`--i:${i}`}>
+            <Phone src={`/screens/${shots[i]}.webp`} alt={f.alt} width={281} />
+            <h3>{f.t}</h3>
+            <p>{f.d}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="privacy" class="wrap">
+      <div class="dark" data-reveal>
+        <span class="glow" aria-hidden="true" />
+        <h2 class="h">{t('privacy.title')}</h2>
+        <ul>
+          {m.privacy.items.map((p: { t: string; d: string }, i: number) => (
+            <li><span class="dot" style={`background:${dots[i]}`} /><div><b>{p.t}</b><p>{p.d}</p></div></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="final" data-reveal>
+      <Logo size={112} radius={28} />
+      <h2 class="h">{t('final.title')}</h2>
+      <StoreButton locale={locale} />
+    </section>
+  </main>
+
+  <script>
+    // Blocks below the fold rise in as they scroll into view. Content is
+    // visible without JS; only what starts off screen gets the hidden state.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (!e.isIntersecting) continue;
+            e.target.classList.add('revealed');
+            io.unobserve(e.target);
+          }
+        },
+        { threshold: 0.15 },
+      );
+      for (const el of document.querySelectorAll<HTMLElement>('[data-reveal]')) {
+        if (el.getBoundingClientRect().top < innerHeight) continue;
+        el.classList.add('pre-reveal');
+        io.observe(el);
+      }
+    }
+  </script>
+</Layout>
+
+<style>
+/* Hero: copy on the left, two tilted phones among colour blobs. */
+.hero {
+  display: grid; grid-template-columns: minmax(0, 560px) 1fr; align-items: center; gap: 40px;
+  min-height: 780px;
+}
+.hero h1 { font-size: clamp(44px, 5.3vw, 76px); line-height: 1.02; letter-spacing: -1.5px; }
+.lead { font-size: 21px; line-height: 1.5; font-weight: 600; color: var(--sub); margin: 28px 0 40px; max-width: 460px; }
+.art { position: relative; height: 700px; width: 700px; justify-self: center; }
+.art > * { position: absolute; }
+.shot-a { left: 70px; top: 70px; rotate: -6deg; }
+.shot-b { left: 330px; top: 20px; rotate: 5deg; }
+/* Narrower screens: the art keeps its layout and shrinks as a whole. */
+@media (max-width: 1320px) { .art { zoom: 0.8; } }
+@media (max-width: 1080px) {
+  .hero { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; padding-block: 32px 0; min-height: 0; }
+  .lead { margin-inline: auto; }
+  .art { zoom: 0.75; }
+}
+@media (max-width: 600px) {
+  .lead { font-size: 18px; margin: 20px auto 32px; }
+  .art { zoom: 0.5; }
+}
+
+/* Features: three phones with captions. */
+.features { padding-block: 80px 120px; }
+.features h2, .final h2 { font-size: clamp(34px, 3.6vw, 52px); text-align: center; letter-spacing: -1.5px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 64px; justify-items: center; }
+.grid article { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.grid h3 { font-family: var(--display); font-weight: 700; font-size: 22px; margin-top: 36px; }
+.grid p { font-size: 16px; font-weight: 600; color: var(--sub); margin-top: 8px; }
+@media (max-width: 960px) {
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 64px; }
+  .features { padding-block: 56px 72px; }
+}
+
+/* Privacy: the ink card. */
+.dark {
+  position: relative; overflow: hidden;
+  display: grid; grid-template-columns: 420px 1fr; gap: 64px; align-items: center;
+  padding: 72px 80px; border-radius: 48px; background: var(--ink); color: #fff;
+}
+.glow { position: absolute; right: -60px; top: -60px; width: 240px; height: 240px; border-radius: 50%; background: var(--blue); opacity: 0.35; }
+.dark h2 { position: relative; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -1.5px; }
+.dark ul { position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+.dark li { display: flex; gap: 20px; align-items: flex-start; }
+.dot { flex: none; width: 14px; height: 14px; border-radius: 50%; margin-top: 7px; }
+.dark b { font-weight: 800; font-size: 20px; }
+.dark li p { font-size: 16px; opacity: 0.7; margin-top: 4px; }
+@media (max-width: 960px) {
+  .dark { grid-template-columns: 1fr; gap: 36px; padding: 48px 32px; border-radius: 36px; }
+}
+
+/* Closing call. */
+.final { display: flex; flex-direction: column; align-items: center; gap: 32px; padding: 140px 20px; }
+.final :global(.logo) { box-shadow: 0 20px 40px rgb(27 21 48 / 0.2); }
+@media (max-width: 960px) { .final { padding-block: 88px; } }
+</style>

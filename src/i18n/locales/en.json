@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "title": "Palitra - a mood journal for iPhone",
+    "description": "Every feeling has a color. A mood journal for iPhone: 8 core feelings and their shades, your month in two rings. No sign-up, everything stays on your phone."
+  },
+  "nav": {
+    "sections": "Sections",
+    "links": "Links",
+    "features": "Features",
+    "privacy": "Privacy",
+    "support": "Support",
+    "download": "Download"
+  },
+  "store": {
+    "small": "Download on the",
+    "big": "App Store",
+    "label": "Download on the App Store"
+  },
+  "hero": {
+    "title": "Every feeling has a color",
+    "lead": "A mood journal for iPhone. No sign-up, everything stays on your phone.",
+    "shotHome": "Palitra home screen: how are you now, this week, today's entries",
+    "shotCalendar": "Calendar: every day painted in its mood"
+  },
+  "features": {
+    "title": "What's inside",
+    "items": [
+      {
+        "t": "8 core feelings",
+        "d": "Plus shades - as precise as you like",
+        "alt": "Picking a feeling and its shade"
+      },
+      {
+        "t": "Your month in color",
+        "d": "Feelings and mood in two rings",
+        "alt": "Statistics: rings of feelings and mood"
+      },
+      {
+        "t": "Your palette",
+        "d": "The feelings you have most often",
+        "alt": "Profile with your palette"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Yours only",
+    "items": [
+      {
+        "t": "No account",
+        "d": "No email, no password"
+      },
+      {
+        "t": "Only on your phone",
+        "d": "Entries never leave for any server"
+      },
+      {
+        "t": "Face ID and passcode",
+        "d": "Only you can open your journal"
+      }
+    ]
+  },
+  "final": {
+    "title": "Try it today"
+  },
+  "footer": {
+    "support": "Support",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
+  },
+  "support": {
+    "meta": {
+      "title": "Palitra Support",
+      "description": "Contact us and answers to common questions about Palitra, a mood journal for iPhone."
+    },
+    "title": "Support",
+    "lead": "Didn't find an answer? Write to us - we reply within a couple of days.",
+    "emailLabel": "Email",
+    "write": "Write to us",
+    "mailSubject": "Palitra support",
+    "faqTitle": "FAQ",
+    "faq": [
+      {
+        "q": "Where are my entries stored?",
+        "a": "Only on your iPhone. There is no account and no server."
+      },
+      {
+        "q": "How do I move my journal to a new iPhone?",
+        "a": "Use an iPhone backup in iCloud or on your computer - your journal moves along with it."
+      },
+      {
+        "q": "I forgot my passcode",
+        "a": "Without an account the passcode can't be recovered. On the passcode screen tap “Forgot passcode?” - the journal resets and all entries are deleted."
+      },
+      {
+        "q": "How do I change how the app addresses me?",
+        "a": "Profile → Address."
+      },
+      {
+        "q": "How do I change the reminder time?",
+        "a": "Profile → Reminder."
+      },
+      {
+        "q": "How do I delete all my data?",
+        "a": "Profile → Reset journal, or just delete the app - all entries are deleted with it."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "meta": {
+      "title": "Palitra Privacy Policy",
+      "description": "Palitra collects nothing: no account, no servers, every entry stays on your iPhone."
+    },
+    "title": "Privacy Policy",
+    "updated": "Effective {date}",
+    "sections": [
+      {
+        "h": "In short",
+        "p": [
+          "Palitra does not collect or share your data. The app has no account and no servers: everything you record is stored only on your iPhone."
+        ]
+      },
+      {
+        "h": "What data the app holds",
+        "list": [
+          "<b>Entries:</b> mood, feelings and shades, notes, date and time.",
+          "<b>Settings:</b> how the app addresses you, reminder time, passcode, whether Face ID is on."
+        ],
+        "p": [
+          "This data is stored on your device and never leaves it unless you act."
+        ]
+      },
+      {
+        "h": "What we don't do",
+        "list": [
+          "We don't collect or store your data on our servers.",
+          "We don't sell or share data with third parties.",
+          "We don't show ads or use advertising trackers."
+        ]
+      },
+      {
+        "h": "Face ID and passcode",
+        "p": [
+          "Face ID is checked by iOS. The app only receives the result - recognized or not - and has no access to biometric data. The passcode is kept in the device's secure storage."
+        ]
+      },
+      {
+        "h": "Reminders",
+        "p": [
+          "Notifications are created on the device itself. They need neither the internet nor our servers. You can turn them off in the profile or in iOS settings."
+        ]
+      },
+      {
+        "h": "Backups and export",
+        "p": [
+          "If iCloud or computer backups are on, app data may be included in the backup. Its storage is governed by Apple's rules and your settings.",
+          "Export creates a file only when you ask. Where to send it is up to you."
+        ]
+      },
+      {
+        "h": "Deleting data",
+        "p": [
+          "Delete the app or reset the journal and the data is removed from the device. We have no copy, so we can't restore it."
+        ]
+      },
+      {
+        "h": "Children",
+        "p": [
+          "We don't collect personal data from anyone, including children."
+        ]
+      },
+      {
+        "h": "Support requests",
+        "p": [
+          "If you write to {email}, we use your address and message only to reply and don't share them with third parties."
+        ]
+      },
+      {
+        "h": "Changes to this policy",
+        "p": [
+          "We publish new versions on this page with their effective date."
+        ]
+      },
+      {
+        "h": "Governing law",
+        "p": [
+          "This policy follows the Law of the Republic of Kazakhstan “On Personal Data and Its Protection”."
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "Bangert Studio, Republic of Kazakhstan<br>{email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Palitra Terms of Use",
+      "description": "Terms of use of Palitra, a mood journal for iPhone by Bangert Studio."
+    },
+    "title": "Terms of Use",
+    "updated": "Effective {date}",
+    "sections": [
+      {
+        "h": "1. General",
+        "p": [
+          "These terms are an agreement between you and Bangert Studio (“we”) on the use of the Palitra app. By installing or using the app, you accept these terms. If you don't agree, don't use the app."
+        ]
+      },
+      {
+        "h": "2. What Palitra is",
+        "p": [
+          "Palitra is a mood journal for self-reflection. It is not a medical device, doesn't make diagnoses and doesn't replace professional help.",
+          "If you're struggling or your life is at risk, contact a professional or your local emergency number."
+        ]
+      },
+      {
+        "h": "3. License",
+        "p": [
+          "We grant you a personal, non-exclusive, non-transferable license to use the app on your Apple devices in line with the App Store rules."
+        ]
+      },
+      {
+        "h": "4. Your data",
+        "p": [
+          "Your entries belong to you and are stored only on your device. You are responsible for keeping your device, passcode and backups safe.",
+          "A forgotten passcode can't be recovered: access returns only by resetting the journal, which deletes all entries. See the {privacy} for details."
+        ]
+      },
+      {
+        "h": "5. What's not allowed",
+        "list": [
+          "Copying, modifying, decompiling the app or trying to obtain its source code.",
+          "Distributing, selling or renting the app.",
+          "Bypassing security features.",
+          "Using the app in violation of the law."
+        ]
+      },
+      {
+        "h": "6. Intellectual property",
+        "p": [
+          "The name, logo, design, code and other materials of the app belong to Bangert Studio and are protected by law."
+        ]
+      },
+      {
+        "h": "7. No warranty",
+        "p": [
+          "The app is provided “as is”. We work to keep it stable but don't guarantee it is free of errors or interruptions. To the extent permitted by law, we are not liable for data loss or indirect damages."
+        ]
+      },
+      {
+        "h": "8. Updates and termination",
+        "p": [
+          "We may update the app and change or remove features. You can stop using it at any time - just delete the app."
+        ]
+      },
+      {
+        "h": "9. Apple",
+        "p": [
+          "These terms are between you and us, not Apple. Apple is not responsible for the app or its support. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them."
+        ]
+      },
+      {
+        "h": "10. Governing law",
+        "p": [
+          "These terms are governed by the laws of the Republic of Kazakhstan. Disputes are settled by negotiation, and failing that, in court at Bangert Studio's location."
+        ]
+      },
+      {
+        "h": "11. Changes to these terms",
+        "p": [
+          "We publish new versions on this page with their effective date. By continuing to use the app, you accept the updated terms."
+        ]
+      },
+      {
+        "h": "12. Contact",
+        "p": [
+          "Bangert Studio, Republic of Kazakhstan<br>{email}"
+        ]
+      }
+    ],
+    "privacyLink": "Privacy Policy"
+  }
+}

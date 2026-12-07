@@ -1,0 +1,103 @@
+---
+import '../styles/main.css';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import Logo from './Logo.astro';
+import StoreButton from './StoreButton.astro';
+import { LOCALES, DEFAULT_LOCALE, HTML_LANG, OG_LOCALES, pathFor, useT, type Locale } from '../i18n';
+import { links } from '../links';
+
+interface Props {
+  locale: Locale;
+  /** '' for home, '/privacy', '/terms', '/support'. */
+  page?: string;
+  title: string;
+  description: string;
+}
+const { locale, page = '', title, description } = Astro.props;
+const t = useT(locale);
+const site = Astro.site!.origin;
+const canonical = site + pathFor(locale, page);
+const home = pathFor(locale);
+// Section links work from any page: on home they are plain anchors.
+const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
+---
+
+<!doctype html>
+<html lang={HTML_LANG[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {LOCALES.map((alt) => <link rel="alternate" hreflang={alt} href={site + pathFor(alt, page)} />)}
+    <link rel="alternate" hreflang="x-default" href={site + pathFor(DEFAULT_LOCALE, page)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content={OG_LOCALES[locale]} />
+    <meta property="og:site_name" content="Palitra" />
+    <meta name="theme-color" content="#FFF7EE" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" />
+  </head>
+  <body>
+    <header class="wrap topbar">
+      <a href={home} class="brand" aria-label="Palitra">
+        <Logo size={40} radius={11} />
+        <span class="h">palitra</span>
+      </a>
+      <nav class="nav" aria-label={t('nav.sections')}>
+        <a href={anchor('features')}>{t('nav.features')}</a>
+        <a href={anchor('privacy')}>{t('nav.privacy')}</a>
+        <a href={pathFor(locale, '/support')}>{t('nav.support')}</a>
+      </nav>
+      <div class="actions">
+        <LanguageSwitcher locale={locale} page={page} />
+        <StoreButton locale={locale} compact />
+      </div>
+    </header>
+
+    <slot />
+
+    <footer class="wrap footer">
+      <span>© 2026 Palitra · <a href={links.developers} target="_blank" rel="noopener">Bangert Studio</a></span>
+      <nav aria-label={t('nav.links')}>
+        <a href={pathFor(locale, '/support')}>{t('footer.support')}</a>
+        <a href={pathFor(locale, '/privacy')}>{t('footer.privacy')}</a>
+        <a href={pathFor(locale, '/terms')}>{t('footer.terms')}</a>
+      </nav>
+    </footer>
+  </body>
+</html>
+
+<style>
+.topbar {
+  display: flex; align-items: center; gap: 36px;
+  height: 88px; padding-top: env(safe-area-inset-top, 0px); position: relative; z-index: 2;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand .h { font-size: 22px; letter-spacing: -0.5px; }
+.nav { display: flex; gap: 36px; margin-left: auto; }
+.nav a, .footer a { transition: color 160ms; }
+.nav a { font-weight: 700; font-size: 15px; color: var(--sub); }
+.nav a:hover, .footer a:hover { color: var(--ink); }
+.actions { display: flex; align-items: center; gap: 8px; }
+@media (max-width: 860px) {
+  .topbar { gap: 12px; }
+  .topbar { height: 72px; }
+  .nav { display: none; }
+  .actions { margin-left: auto; }
+}
+
+.footer {
+  margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 120px; padding-block: 28px calc(28px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; color: var(--muted);
+}
+.footer nav { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+</style>

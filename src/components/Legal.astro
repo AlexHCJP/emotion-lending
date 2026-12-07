@@ -1,0 +1,54 @@
+---
+/**
+ * The privacy policy and the terms: one readable column, date line, then
+ * sections. Section text is trusted copy from the locale files: it may
+ * carry <b> and <br>, plus {email} and {privacy} links.
+ */
+import Layout from './Layout.astro';
+import { formatDate, messagesFor, pathFor, type Locale } from '../i18n';
+import { links } from '../links';
+
+interface Props { locale: Locale; page: '/privacy' | '/terms' }
+const { locale, page } = Astro.props;
+const all = messagesFor(locale);
+const m = page === '/privacy' ? all.privacyPolicy : all.terms;
+
+/** Date of the current wording; bump it whenever the text changes. */
+const UPDATED = new Date(2026, 11, 7);
+const updated = m.updated.replace('{date}', formatDate(locale, UPDATED, { dateStyle: 'long' }));
+
+const rich = (text: string) => text
+  .replaceAll('{email}', `<a href="mailto:${links.email}">${links.email}</a>`)
+  .replaceAll('{privacy}', `<a href="${pathFor(locale, '/privacy')}">${m.privacyLink}</a>`);
+type Section = { h: string; p?: string[]; list?: string[] };
+---
+
+<Layout locale={locale} page={page} title={m.meta.title} description={m.meta.description}>
+  <main class="wrap">
+    <article class="doc">
+      <h1 class="h up">{m.title}</h1>
+      <p class="date up d1">{updated}</p>
+      <div class="up d2">
+        {m.sections.map((s: Section) => (
+          <>
+            <h2>{s.h}</h2>
+            {s.list && <ul>{s.list.map((li) => <li set:html={rich(li)} />)}</ul>}
+            {s.p?.map((text) => <p set:html={rich(text)} />)}
+          </>
+        ))}
+      </div>
+    </article>
+  </main>
+</Layout>
+
+<style>
+  .doc { max-width: 760px; margin: 0 auto; padding-block: 72px 120px; }
+  h1 { font-size: clamp(36px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -1.5px; }
+  .date { font-size: 15px; font-weight: 700; color: var(--muted); margin-top: 20px; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: 22px; letter-spacing: -0.4px; margin: 44px 0 14px; }
+  p, li { font-size: 17px; line-height: 1.65; color: var(--text); margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  .doc :global(b) { color: var(--ink); }
+  .doc :global(a) { color: var(--blue); font-weight: 700; }
+  @media (max-width: 720px) { .doc { padding-block: 40px 72px; } }
+</style>
