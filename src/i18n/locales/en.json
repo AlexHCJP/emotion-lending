@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Palitra - a mood journal for iPhone",
+    "title": "Palira - a mood journal for iPhone",
     "description": "Every feeling has a color. A mood journal for iPhone: 8 core feelings and their shades, your month in two rings. No sign-up, everything stays on your phone."
   },
   "nav": {
@@ -19,7 +19,7 @@
   "hero": {
     "title": "Every feeling has a color",
     "lead": "A mood journal for iPhone. No sign-up, everything stays on your phone.",
-    "shotHome": "Palitra home screen: how are you now, this week, today's entries",
+    "shotHome": "Palira home screen: how are you now, this week, today's entries",
     "shotCalendar": "Calendar: every day painted in its mood"
   },
   "features": {
@@ -69,14 +69,14 @@
   },
   "support": {
     "meta": {
-      "title": "Palitra Support",
-      "description": "Contact us and answers to common questions about Palitra, a mood journal for iPhone."
+      "title": "Palira Support",
+      "description": "Contact us and answers to common questions about Palira, a mood journal for iPhone."
     },
     "title": "Support",
     "lead": "Didn't find an answer? Write to us - we reply within a couple of days.",
     "emailLabel": "Email",
     "write": "Write to us",
-    "mailSubject": "Palitra support",
+    "mailSubject": "Palira support",
     "faqTitle": "FAQ",
     "faq": [
       {
@@ -107,8 +107,8 @@
   },
   "privacyPolicy": {
     "meta": {
-      "title": "Palitra Privacy Policy",
-      "description": "Palitra collects nothing: no account, no servers, every entry stays on your iPhone."
+      "title": "Palira Privacy Policy",
+      "description": "Palira collects nothing: no account, no servers, every entry stays on your iPhone."
     },
     "title": "Privacy Policy",
     "updated": "Effective {date}",
@@ -116,7 +116,7 @@
       {
         "h": "In short",
         "p": [
-          "Palitra does not collect or share your data. The app has no account and no servers: everything you record is stored only on your iPhone."
+          "Palira does not collect or share your data. The app has no account and no servers: everything you record is stored only on your iPhone."
         ]
       },
       {
@@ -196,8 +196,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Palitra Terms of Use",
-      "description": "Terms of use of Palitra, a mood journal for iPhone by Bangert Studio."
+      "title": "Palira Terms of Use",
+      "description": "Terms of use of Palira, a mood journal for iPhone by Bangert Studio."
     },
     "title": "Terms of Use",
     "updated": "Effective {date}",
@@ -205,13 +205,13 @@
       {
         "h": "1. General",
         "p": [
-          "These terms are an agreement between you and Bangert Studio (“we”) on the use of the Palitra app. By installing or using the app, you accept these terms. If you don't agree, don't use the app."
+          "These terms are an agreement between you and Bangert Studio (“we”) on the use of the Palira app. By installing or using the app, you accept these terms. If you don't agree, don't use the app."
         ]
       },
       {
-        "h": "2. What Palitra is",
+        "h": "2. What Palira is",
         "p": [
-          "Palitra is a mood journal for self-reflection. It is not a medical device, doesn't make diagnoses and doesn't replace professional help.",
+          "Palira is a mood journal for self-reflection. It is not a medical device, doesn't make diagnoses and doesn't replace professional help.",
           "If you're struggling or your life is at risk, contact a professional or your local emergency number."
         ]
       },

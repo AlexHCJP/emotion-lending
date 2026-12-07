@@ -37,7 +37,7 @@ const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content={OG_LOCALES[locale]} />
-    <meta property="og:site_name" content="Palitra" />
+    <meta property="og:site_name" content="Palira" />
     <meta name="theme-color" content="#FFF7EE" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -47,9 +47,9 @@ const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
   </head>
   <body>
     <header class="wrap topbar">
-      <a href={home} class="brand" aria-label="Palitra">
+      <a href={home} class="brand" aria-label="Palira">
         <Logo size={40} radius={11} />
-        <span class="h">palitra</span>
+        <span class="h">palira</span>
       </a>
       <nav class="nav" aria-label={t('nav.sections')}>
         <a href={anchor('features')}>{t('nav.features')}</a>
@@ -65,7 +65,7 @@ const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
     <slot />
 
     <footer class="wrap footer">
-      <span>© 2026 Palitra · <a href={links.developers} target="_blank" rel="noopener">Bangert Studio</a></span>
+      <span>© 2026 Palira · <a href={links.developers} target="_blank" rel="noopener">Bangert Studio</a></span>
       <nav aria-label={t('nav.links')}>
         <a href={pathFor(locale, '/support')}>{t('footer.support')}</a>
         <a href={pathFor(locale, '/privacy')}>{t('footer.privacy')}</a>
