@@ -18,6 +18,10 @@
   --gutter: clamp(20px, 6vw, 120px);
   color-scheme: light;
 }
+/* Manrope and Unbounded lack Kazakh's own letters (Қ, Ә, Ұ, Ғ, Ң...):
+   Kazakh reads in the system face, whole words in one face. */
+:root:lang(kk) { --font: system-ui, sans-serif; --display: system-ui, sans-serif; }
+
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }

@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "title": "Palira - journal d'humeur pour iPhone",
+    "description": "Chaque émotion a sa couleur. Un journal d'humeur pour iPhone : 8 émotions de base et leurs nuances, ton mois en deux anneaux. Sans inscription, tout reste sur ton téléphone."
+  },
+  "nav": {
+    "sections": "Rubriques",
+    "links": "Liens",
+    "features": "Fonctionnalités",
+    "privacy": "Confidentialité",
+    "support": "Assistance",
+    "download": "Télécharger"
+  },
+  "store": {
+    "small": "Télécharger dans",
+    "big": "App Store",
+    "label": "Télécharger dans l'App Store"
+  },
+  "hero": {
+    "title": "Chaque émotion a sa couleur",
+    "lead": "Un journal d'humeur pour iPhone. Sans inscription, tout reste sur ton téléphone.",
+    "shotHome": "Écran d'accueil de Palira : comment tu te sens, cette semaine, les entrées du jour",
+    "shotCalendar": "Calendrier : chaque jour prend la couleur de son humeur"
+  },
+  "features": {
+    "title": "Ce qu'il y a dedans",
+    "items": [
+      {
+        "t": "8 émotions de base",
+        "d": "Et leurs nuances - aussi précis que tu veux",
+        "alt": "Choix d'une émotion et de sa nuance"
+      },
+      {
+        "t": "Ton mois en couleurs",
+        "d": "Émotions et humeur en deux anneaux",
+        "alt": "Statistiques : anneaux des émotions et de l'humeur"
+      },
+      {
+        "t": "Ta palette",
+        "d": "Les émotions que tu ressens le plus souvent",
+        "alt": "Profil avec ta palette"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Rien qu'à toi",
+    "items": [
+      {
+        "t": "Sans compte",
+        "d": "Ni e-mail, ni mot de passe"
+      },
+      {
+        "t": "Seulement sur ton téléphone",
+        "d": "Tes entrées ne partent vers aucun serveur"
+      },
+      {
+        "t": "Face ID et code",
+        "d": "Toi seul peux ouvrir ton journal"
+      }
+    ]
+  },
+  "final": {
+    "title": "Essaie-le dès aujourd'hui"
+  },
+  "footer": {
+    "support": "Assistance",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation"
+  },
+  "support": {
+    "meta": {
+      "title": "Assistance Palira",
+      "description": "Nous contacter et réponses aux questions fréquentes sur Palira, le journal d'humeur pour iPhone."
+    },
+    "title": "Assistance",
+    "lead": "Tu n'as pas trouvé de réponse ? Écris-nous - on répond sous deux ou trois jours.",
+    "emailLabel": "E-mail",
+    "write": "Nous écrire",
+    "mailSubject": "Assistance Palira",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Où sont stockées mes entrées ?",
+        "a": "Uniquement sur ton iPhone. Il n'y a ni compte ni serveur."
+      },
+      {
+        "q": "Comment transférer mon journal sur un nouvel iPhone ?",
+        "a": "Utilise une sauvegarde de ton iPhone dans iCloud ou sur ton ordinateur - ton journal suivra avec elle."
+      },
+      {
+        "q": "J'ai oublié mon code",
+        "a": "Sans compte, le code ne peut pas être récupéré. Sur l'écran du code, touche « Code oublié ? » - le journal est réinitialisé et toutes les entrées sont supprimées."
+      },
+      {
+        "q": "Comment changer la façon dont l'app s'adresse à moi ?",
+        "a": "Profil → Genre."
+      },
+      {
+        "q": "Comment changer l'heure du rappel ?",
+        "a": "Profil → Réglages → Rappel."
+      },
+      {
+        "q": "Comment supprimer toutes mes données ?",
+        "a": "Profil → Réglages → Réinitialiser le journal, ou supprime simplement l'app - toutes les entrées disparaissent avec elle."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "meta": {
+      "title": "Politique de confidentialité de Palira",
+      "description": "Palira n'a ni compte ni serveurs : les entrées restent sur votre iPhone et l'app n'envoie que des statistiques d'utilisation anonymes."
+    },
+    "title": "Politique de confidentialité",
+    "updated": "En vigueur à compter du {date}",
+    "sections": [
+      {
+        "h": "En bref",
+        "p": [
+          "Palira ne collecte ni ne transmet vos entrées. L'app n'a ni compte ni serveurs : les entrées et les notes sont stockées uniquement sur votre iPhone. Pour améliorer l'app, nous recevons des statistiques d'utilisation anonymes via AppMetrica."
+        ]
+      },
+      {
+        "h": "Données présentes dans l'app",
+        "list": [
+          "<b>Entrées :</b> humeur, émotions et nuances, notes, date et heure.",
+          "<b>Réglages :</b> façon dont l'app s'adresse à vous, heure du rappel, code, activation ou non de Face ID."
+        ],
+        "p": [
+          "Ces données sont stockées sur votre appareil et ne le quittent jamais sans une action de votre part."
+        ]
+      },
+      {
+        "h": "Ce que nous ne faisons pas",
+        "list": [
+          "Nous ne collectons ni ne conservons vos entrées ou vos notes.",
+          "Nous ne vendons ni ne transmettons de données à des tiers.",
+          "Nous n'affichons pas de publicité et n'utilisons pas de traqueurs publicitaires."
+        ]
+      },
+      {
+        "h": "Statistiques",
+        "p": [
+          "L'app envoie des statistiques anonymes à AppMetrica (YANDEX LLC) : écrans ouverts, actions effectuées (par exemple « entrée créée »), rapports de plantage, modèle de l'appareil et version du système.",
+          "Le contenu des entrées, les émotions, les notes et le code n'y figurent jamais. La localisation n'est pas collectée. Les données ne sont liées ni à votre nom ni à votre e-mail."
+        ]
+      },
+      {
+        "h": "Face ID et code",
+        "p": [
+          "Face ID est vérifié par iOS. L'app reçoit uniquement le résultat - reconnu ou non - et n'a pas accès aux données biométriques. Le code est conservé dans le stockage sécurisé de l'appareil."
+        ]
+      },
+      {
+        "h": "Rappels",
+        "p": [
+          "Les notifications sont créées sur l'appareil lui-même. Elles n'ont besoin ni d'Internet ni de nos serveurs. Vous pouvez les désactiver dans le profil ou dans les réglages d'iOS."
+        ]
+      },
+      {
+        "h": "Sauvegardes et export",
+        "p": [
+          "Si les sauvegardes iCloud ou sur ordinateur sont activées, les données de l'app peuvent être incluses dans la sauvegarde. Leur conservation est régie par les règles d'Apple et par vos réglages.",
+          "L'export crée un fichier uniquement à votre demande. C'est vous qui décidez où l'envoyer."
+        ]
+      },
+      {
+        "h": "Suppression des données",
+        "p": [
+          "Si vous supprimez l'app ou réinitialisez le journal, les données sont effacées de l'appareil. Nous n'en avons aucune copie et ne pouvons donc pas les restaurer."
+        ]
+      },
+      {
+        "h": "Enfants",
+        "p": [
+          "Nous ne collectons de données personnelles auprès de personne, y compris les enfants."
+        ]
+      },
+      {
+        "h": "Demandes d'assistance",
+        "p": [
+          "Si vous écrivez à {email}, nous utilisons votre adresse et votre message uniquement pour vous répondre et ne les transmettons pas à des tiers."
+        ]
+      },
+      {
+        "h": "Modifications de cette politique",
+        "p": [
+          "Nous publions les nouvelles versions sur cette page avec leur date d'entrée en vigueur."
+        ]
+      },
+      {
+        "h": "Droit applicable",
+        "p": [
+          "Cette politique est conforme à la loi de la République du Kazakhstan « Sur les données personnelles et leur protection »."
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "Bangert Studio, République du Kazakhstan<br>{email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Conditions d'utilisation de Palira",
+      "description": "Conditions d'utilisation de Palira, le journal d'humeur pour iPhone de Bangert Studio."
+    },
+    "title": "Conditions d'utilisation",
+    "updated": "En vigueur à compter du {date}",
+    "sections": [
+      {
+        "h": "1. Dispositions générales",
+        "p": [
+          "Les présentes conditions constituent un accord entre vous et Bangert Studio (« nous ») concernant l'utilisation de l'app Palira. En installant ou en utilisant l'app, vous acceptez ces conditions. Si vous n'êtes pas d'accord, n'utilisez pas l'app."
+        ]
+      },
+      {
+        "h": "2. Ce qu'est Palira",
+        "p": [
+          "Palira est un journal d'humeur destiné à l'introspection. Ce n'est pas un dispositif médical : l'app ne pose pas de diagnostic et ne remplace pas une aide professionnelle.",
+          "Si vous traversez une période difficile ou si votre vie est en danger, contactez un professionnel ou le numéro d'urgence local."
+        ]
+      },
+      {
+        "h": "3. Licence",
+        "p": [
+          "Nous vous accordons une licence personnelle, non exclusive et non transférable pour utiliser l'app sur vos appareils Apple, conformément aux règles de l'App Store."
+        ]
+      },
+      {
+        "h": "4. Vos données",
+        "p": [
+          "Vos entrées vous appartiennent et sont stockées uniquement sur votre appareil. Vous êtes responsable de la sécurité de votre appareil, de votre code et de vos sauvegardes.",
+          "Un code oublié ne peut pas être récupéré : l'accès n'est rétabli qu'en réinitialisant le journal, ce qui supprime toutes les entrées. Pour plus de détails, consultez la {privacy}."
+        ]
+      },
+      {
+        "h": "5. Ce qui est interdit",
+        "list": [
+          "Copier, modifier, décompiler l'app ou tenter d'obtenir son code source.",
+          "Distribuer, vendre ou louer l'app.",
+          "Contourner les fonctions de sécurité.",
+          "Utiliser l'app en violation de la loi."
+        ]
+      },
+      {
+        "h": "6. Propriété intellectuelle",
+        "p": [
+          "Le nom, le logo, le design, le code et les autres éléments de l'app appartiennent à Bangert Studio et sont protégés par la loi."
+        ]
+      },
+      {
+        "h": "7. Absence de garantie",
+        "p": [
+          "L'app est fournie « en l'état ». Nous nous efforçons d'en assurer la stabilité, mais ne garantissons pas l'absence d'erreurs ou d'interruptions. Dans les limites permises par la loi, nous ne sommes pas responsables de la perte de données ni des dommages indirects."
+        ]
+      },
+      {
+        "h": "8. Mises à jour et résiliation",
+        "p": [
+          "Nous pouvons mettre à jour l'app, modifier ou supprimer des fonctionnalités. Vous pouvez cesser de l'utiliser à tout moment - il suffit de supprimer l'app."
+        ]
+      },
+      {
+        "h": "9. Apple",
+        "p": [
+          "Les présentes conditions sont conclues entre vous et nous, et non avec Apple. Apple n'est pas responsable de l'app ni de son assistance. Apple et ses filiales sont des tiers bénéficiaires des présentes conditions et peuvent en exiger l'application."
+        ]
+      },
+      {
+        "h": "10. Droit applicable",
+        "p": [
+          "Les présentes conditions sont régies par la législation de la République du Kazakhstan. Les litiges sont réglés par la négociation et, à défaut, devant le tribunal du lieu d'établissement de Bangert Studio."
+        ]
+      },
+      {
+        "h": "11. Modifications des conditions",
+        "p": [
+          "Nous publions les nouvelles versions sur cette page avec leur date d'entrée en vigueur. En continuant d'utiliser l'app, vous acceptez les conditions mises à jour."
+        ]
+      },
+      {
+        "h": "12. Contact",
+        "p": [
+          "Bangert Studio, République du Kazakhstan<br>{email}"
+        ]
+      }
+    ],
+    "privacyLink": "Politique de confidentialité"
+  }
+}

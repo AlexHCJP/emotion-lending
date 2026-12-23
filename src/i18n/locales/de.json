@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "title": "Palira - Stimmungstagebuch fürs iPhone",
+    "description": "Jedes Gefühl hat seine Farbe. Ein Stimmungstagebuch fürs iPhone: 8 Grundgefühle und ihre Nuancen, dein Monat in zwei Ringen. Ohne Anmeldung, alles bleibt auf deinem Handy."
+  },
+  "nav": {
+    "sections": "Bereiche",
+    "links": "Links",
+    "features": "Funktionen",
+    "privacy": "Datenschutz",
+    "support": "Support",
+    "download": "Laden"
+  },
+  "store": {
+    "small": "Laden im",
+    "big": "App Store",
+    "label": "Laden im App Store"
+  },
+  "hero": {
+    "title": "Jedes Gefühl hat seine Farbe",
+    "lead": "Ein Stimmungstagebuch fürs iPhone. Ohne Anmeldung, alles bleibt auf deinem Handy.",
+    "shotHome": "Startbildschirm von Palira: wie es dir gerade geht, diese Woche, heutige Einträge",
+    "shotCalendar": "Kalender: jeder Tag in der Farbe seiner Stimmung"
+  },
+  "features": {
+    "title": "Was drinsteckt",
+    "items": [
+      {
+        "t": "8 Grundgefühle",
+        "d": "Dazu Nuancen - so genau, wie du magst",
+        "alt": "Ein Gefühl und seine Nuance auswählen"
+      },
+      {
+        "t": "Dein Monat in Farbe",
+        "d": "Gefühle und Stimmung in zwei Ringen",
+        "alt": "Statistik: Ringe für Gefühle und Stimmung"
+      },
+      {
+        "t": "Deine Palette",
+        "d": "Die Gefühle, die du am häufigsten hast",
+        "alt": "Profil mit deiner Palette"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Nur für dich",
+    "items": [
+      {
+        "t": "Kein Konto",
+        "d": "Keine E-Mail, kein Passwort"
+      },
+      {
+        "t": "Nur auf deinem Handy",
+        "d": "Einträge gehen an keinen Server"
+      },
+      {
+        "t": "Face ID und Code",
+        "d": "Nur du kannst dein Tagebuch öffnen"
+      }
+    ]
+  },
+  "final": {
+    "title": "Probier es noch heute aus"
+  },
+  "footer": {
+    "support": "Support",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen"
+  },
+  "support": {
+    "meta": {
+      "title": "Palira Support",
+      "description": "Kontakt und Antworten auf häufige Fragen zu Palira, dem Stimmungstagebuch fürs iPhone."
+    },
+    "title": "Support",
+    "lead": "Keine Antwort gefunden? Schreib uns - wir antworten innerhalb von ein paar Tagen.",
+    "emailLabel": "E-Mail",
+    "write": "Schreib uns",
+    "mailSubject": "Palira Support",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      {
+        "q": "Wo werden meine Einträge gespeichert?",
+        "a": "Nur auf deinem iPhone. Es gibt kein Konto und keinen Server."
+      },
+      {
+        "q": "Wie übertrage ich mein Tagebuch auf ein neues iPhone?",
+        "a": "Über ein iPhone-Backup in iCloud oder auf deinem Computer - dein Tagebuch zieht einfach mit um."
+      },
+      {
+        "q": "Ich habe meinen Code vergessen",
+        "a": "Ohne Konto lässt sich der Code nicht wiederherstellen. Tippe auf dem Code-Bildschirm auf „Code vergessen?“ - das Tagebuch wird zurückgesetzt und alle Einträge werden gelöscht."
+      },
+      {
+        "q": "Wie ändere ich, wie die App mich anspricht?",
+        "a": "Profil → Geschlecht."
+      },
+      {
+        "q": "Wie ändere ich die Uhrzeit der Erinnerung?",
+        "a": "Profil → Einstellungen → Erinnerung."
+      },
+      {
+        "q": "Wie lösche ich alle meine Daten?",
+        "a": "Profil → Einstellungen → Tagebuch zurücksetzen, oder lösch einfach die App - alle Einträge werden mit ihr gelöscht."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "meta": {
+      "title": "Palira Datenschutzerklärung",
+      "description": "Palira hat kein Konto und keine Server: Einträge bleiben auf deinem iPhone, die App sendet nur anonyme Nutzungsstatistiken."
+    },
+    "title": "Datenschutzerklärung",
+    "updated": "Gültig ab {date}",
+    "sections": [
+      {
+        "h": "Kurz gesagt",
+        "p": [
+          "Palira erhebt deine Einträge nicht und gibt sie nicht weiter. Die App hat kein Konto und keine Server: Einträge und Notizen werden ausschließlich auf deinem iPhone gespeichert. Um die App zu verbessern, erhalten wir über AppMetrica anonyme Nutzungsstatistiken."
+        ]
+      },
+      {
+        "h": "Welche Daten die App enthält",
+        "list": [
+          "<b>Einträge:</b> Stimmung, Gefühle und Nuancen, Notizen, Datum und Uhrzeit.",
+          "<b>Einstellungen:</b> wie die App dich anspricht, Uhrzeit der Erinnerung, Code, ob Face ID aktiviert ist."
+        ],
+        "p": [
+          "Diese Daten werden auf deinem Gerät gespeichert und verlassen es nicht, es sei denn, du veranlasst es selbst."
+        ]
+      },
+      {
+        "h": "Was wir nicht tun",
+        "list": [
+          "Wir erheben und speichern weder deine Einträge noch deine Notizen.",
+          "Wir verkaufen keine Daten und geben sie nicht an Dritte weiter.",
+          "Wir zeigen keine Werbung und nutzen keine Werbe-Tracker."
+        ]
+      },
+      {
+        "h": "Analyse",
+        "p": [
+          "Die App sendet anonyme Statistiken an AppMetrica (YANDEX LLC): welche Bildschirme geöffnet werden, welche Aktionen ausgeführt werden (zum Beispiel „Eintrag erstellt“), Absturzberichte, Gerätemodell und Systemversion.",
+          "Inhalte von Einträgen, Gefühle, Notizen und der Code werden niemals übermittelt. Standortdaten werden nicht erhoben. Die Daten werden nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft."
+        ]
+      },
+      {
+        "h": "Face ID und Code",
+        "p": [
+          "Face ID wird von iOS geprüft. Die App erhält nur das Ergebnis - erkannt oder nicht - und hat keinen Zugriff auf biometrische Daten. Der Code wird im sicheren Speicher des Geräts aufbewahrt."
+        ]
+      },
+      {
+        "h": "Erinnerungen",
+        "p": [
+          "Mitteilungen werden direkt auf dem Gerät erstellt. Sie benötigen weder Internet noch unsere Server. Du kannst sie im Profil oder in den iOS-Einstellungen ausschalten."
+        ]
+      },
+      {
+        "h": "Backups und Export",
+        "p": [
+          "Wenn Backups in iCloud oder auf dem Computer aktiviert sind, können App-Daten im Backup enthalten sein. Für deren Speicherung gelten die Regeln von Apple und deine Einstellungen.",
+          "Der Export erstellt eine Datei nur, wenn du es möchtest. Wohin du sie sendest, entscheidest du."
+        ]
+      },
+      {
+        "h": "Löschen von Daten",
+        "p": [
+          "Wenn du die App löschst oder das Tagebuch zurücksetzt, werden die Daten vom Gerät entfernt. Wir haben keine Kopie und können sie daher nicht wiederherstellen."
+        ]
+      },
+      {
+        "h": "Kinder",
+        "p": [
+          "Wir erheben von niemandem personenbezogene Daten, auch nicht von Kindern."
+        ]
+      },
+      {
+        "h": "Support-Anfragen",
+        "p": [
+          "Wenn du an {email} schreibst, verwenden wir deine Adresse und deine Nachricht nur, um dir zu antworten, und geben sie nicht an Dritte weiter."
+        ]
+      },
+      {
+        "h": "Änderungen dieser Erklärung",
+        "p": [
+          "Neue Fassungen veröffentlichen wir auf dieser Seite mit dem Datum ihres Inkrafttretens."
+        ]
+      },
+      {
+        "h": "Anwendbares Recht",
+        "p": [
+          "Diese Erklärung richtet sich nach dem Gesetz der Republik Kasachstan „Über personenbezogene Daten und deren Schutz“."
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "p": [
+          "Bangert Studio, Republik Kasachstan<br>{email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Palira Nutzungsbedingungen",
+      "description": "Nutzungsbedingungen von Palira, dem Stimmungstagebuch fürs iPhone von Bangert Studio."
+    },
+    "title": "Nutzungsbedingungen",
+    "updated": "Gültig ab {date}",
+    "sections": [
+      {
+        "h": "1. Allgemeines",
+        "p": [
+          "Diese Bedingungen sind eine Vereinbarung zwischen dir und Bangert Studio („wir“) über die Nutzung der App Palira. Indem du die App installierst oder nutzt, akzeptierst du diese Bedingungen. Wenn du nicht einverstanden bist, nutze die App nicht."
+        ]
+      },
+      {
+        "h": "2. Was Palira ist",
+        "p": [
+          "Palira ist ein Stimmungstagebuch zur Selbstreflexion. Es ist kein Medizinprodukt, stellt keine Diagnosen und ersetzt keine professionelle Hilfe.",
+          "Wenn es dir schlecht geht oder dein Leben in Gefahr ist, wende dich an eine Fachperson oder an deinen örtlichen Notruf."
+        ]
+      },
+      {
+        "h": "3. Lizenz",
+        "p": [
+          "Wir gewähren dir eine persönliche, nicht ausschließliche, nicht übertragbare Lizenz zur Nutzung der App auf deinen Apple-Geräten gemäß den Regeln des App Store."
+        ]
+      },
+      {
+        "h": "4. Deine Daten",
+        "p": [
+          "Deine Einträge gehören dir und werden ausschließlich auf deinem Gerät gespeichert. Du bist selbst für die Sicherheit deines Geräts, deines Codes und deiner Backups verantwortlich.",
+          "Ein vergessener Code kann nicht wiederhergestellt werden: Zugriff erhältst du nur durch Zurücksetzen des Tagebuchs, wobei alle Einträge gelöscht werden. Einzelheiten findest du in der {privacy}."
+        ]
+      },
+      {
+        "h": "5. Was nicht erlaubt ist",
+        "list": [
+          "Die App zu kopieren, zu verändern, zu dekompilieren oder zu versuchen, ihren Quellcode zu erlangen.",
+          "Die App zu verbreiten, zu verkaufen oder zu vermieten.",
+          "Sicherheitsfunktionen zu umgehen.",
+          "Die App unter Verstoß gegen geltendes Recht zu nutzen."
+        ]
+      },
+      {
+        "h": "6. Geistiges Eigentum",
+        "p": [
+          "Name, Logo, Design, Code und sonstige Materialien der App gehören Bangert Studio und sind gesetzlich geschützt."
+        ]
+      },
+      {
+        "h": "7. Keine Gewährleistung",
+        "p": [
+          "Die App wird „wie besehen“ bereitgestellt. Wir bemühen uns um einen stabilen Betrieb, garantieren aber nicht, dass sie frei von Fehlern oder Unterbrechungen ist. Soweit gesetzlich zulässig, haften wir nicht für Datenverlust oder indirekte Schäden."
+        ]
+      },
+      {
+        "h": "8. Updates und Beendigung",
+        "p": [
+          "Wir können die App aktualisieren sowie Funktionen ändern oder entfernen. Du kannst die Nutzung jederzeit beenden - lösch einfach die App."
+        ]
+      },
+      {
+        "h": "9. Apple",
+        "p": [
+          "Diese Bedingungen gelten zwischen dir und uns, nicht Apple. Apple ist nicht für die App oder deren Support verantwortlich. Apple und seine Tochtergesellschaften sind Drittbegünstigte dieser Bedingungen und können sie durchsetzen."
+        ]
+      },
+      {
+        "h": "10. Anwendbares Recht",
+        "p": [
+          "Diese Bedingungen unterliegen dem Recht der Republik Kasachstan. Streitigkeiten werden durch Verhandlungen beigelegt, andernfalls vor dem Gericht am Sitz von Bangert Studio."
+        ]
+      },
+      {
+        "h": "11. Änderungen dieser Bedingungen",
+        "p": [
+          "Neue Fassungen veröffentlichen wir auf dieser Seite mit dem Datum ihres Inkrafttretens. Wenn du die App weiter nutzt, akzeptierst du die aktualisierten Bedingungen."
+        ]
+      },
+      {
+        "h": "12. Kontakt",
+        "p": [
+          "Bangert Studio, Republik Kasachstan<br>{email}"
+        ]
+      }
+    ],
+    "privacyLink": "Datenschutzerklärung"
+  }
+}

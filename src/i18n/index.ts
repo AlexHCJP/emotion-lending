@@ -1,16 +1,29 @@
 import ru from './locales/ru.json';
 import en from './locales/en.json';
+import de from './locales/de.json';
+import es from './locales/es.json';
+import fr from './locales/fr.json';
+import pt from './locales/pt.json';
+import tr from './locales/tr.json';
+import kk from './locales/kk.json';
 
-export const LOCALES = ['ru', 'en'] as const;
+export const LOCALES = ['ru', 'en', 'de', 'es', 'fr', 'pt', 'tr', 'kk'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'ru';
 
 /** Switcher labels, written in their own language. */
-export const LOCALE_LABELS: Record<Locale, string> = { ru: 'Русский', en: 'English' };
-export const HTML_LANG: Record<Locale, string> = { ru: 'ru-RU', en: 'en-US' };
-export const OG_LOCALES: Record<Locale, string> = { ru: 'ru_RU', en: 'en_US' };
+export const LOCALE_LABELS: Record<Locale, string> = {
+  ru: 'Русский', en: 'English', de: 'Deutsch', es: 'Español',
+  fr: 'Français', pt: 'Português', tr: 'Türkçe', kk: 'Қазақша',
+};
+export const HTML_LANG: Record<Locale, string> = {
+  ru: 'ru-RU', en: 'en-US', de: 'de-DE', es: 'es', fr: 'fr-FR', pt: 'pt-BR', tr: 'tr-TR', kk: 'kk-KZ',
+};
+export const OG_LOCALES: Record<Locale, string> = {
+  ru: 'ru_RU', en: 'en_US', de: 'de_DE', es: 'es_ES', fr: 'fr_FR', pt: 'pt_BR', tr: 'tr_TR', kk: 'kk_KZ',
+};
 
-const messages: Record<Locale, unknown> = { ru, en };
+const messages: Record<Locale, unknown> = { ru, en, de, es, fr, pt, tr, kk };
 
 export function formatDate(locale: Locale, date: Date, options: Intl.DateTimeFormatOptions): string {
   return new Intl.DateTimeFormat(locale, options).format(date);

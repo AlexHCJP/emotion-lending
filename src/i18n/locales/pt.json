@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "title": "Palira - diário de humor para iPhone",
+    "description": "Cada sentimento tem uma cor. Diário de humor e emoções para iPhone: 8 sentimentos básicos e suas nuances, seu mês em dois anéis. Sem cadastro, tudo fica no seu celular."
+  },
+  "nav": {
+    "sections": "Seções",
+    "links": "Links",
+    "features": "Recursos",
+    "privacy": "Privacidade",
+    "support": "Suporte",
+    "download": "Baixar"
+  },
+  "store": {
+    "small": "Baixar na",
+    "big": "App Store",
+    "label": "Baixar na App Store"
+  },
+  "hero": {
+    "title": "Cada sentimento tem uma cor",
+    "lead": "Um diário de humor para iPhone. Sem cadastro, tudo fica no seu celular.",
+    "shotHome": "Tela inicial do Palira: como você está agora, esta semana, os registros de hoje",
+    "shotCalendar": "Calendário: cada dia pintado com a cor do seu humor"
+  },
+  "features": {
+    "title": "O que tem dentro",
+    "items": [
+      {
+        "t": "8 sentimentos básicos",
+        "d": "E nuances - com toda a precisão que você quiser",
+        "alt": "Escolha de um sentimento e sua nuance"
+      },
+      {
+        "t": "Seu mês em cores",
+        "d": "Sentimentos e humor em dois anéis",
+        "alt": "Estatísticas: anéis de sentimentos e humor"
+      },
+      {
+        "t": "Sua paleta",
+        "d": "Os sentimentos que mais aparecem",
+        "alt": "Perfil com a sua paleta"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Só seu",
+    "items": [
+      {
+        "t": "Sem conta",
+        "d": "Nem e-mail, nem senha"
+      },
+      {
+        "t": "Só no seu celular",
+        "d": "Os registros não vão para nenhum servidor"
+      },
+      {
+        "t": "Face ID e código",
+        "d": "Só você pode abrir o seu diário"
+      }
+    ]
+  },
+  "final": {
+    "title": "Experimente hoje"
+  },
+  "footer": {
+    "support": "Suporte",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso"
+  },
+  "support": {
+    "meta": {
+      "title": "Suporte do Palira",
+      "description": "Fale com a gente e veja respostas às perguntas frequentes sobre o Palira, um diário de humor para iPhone."
+    },
+    "title": "Suporte",
+    "lead": "Não encontrou a resposta? Escreva pra gente - respondemos em até dois dias.",
+    "emailLabel": "E-mail",
+    "write": "Escrever",
+    "mailSubject": "Suporte do Palira",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Onde ficam guardados os meus registros?",
+        "a": "Só no seu iPhone. Não há conta nem servidor."
+      },
+      {
+        "q": "Como passo o diário para um iPhone novo?",
+        "a": "Use um backup do iPhone no iCloud ou no computador - o diário vai junto com ele."
+      },
+      {
+        "q": "Esqueci o código",
+        "a": "Sem conta, não é possível recuperar o código. Na tela do código, toque em “Esqueceu o código?” - o diário será redefinido e todos os registros serão apagados."
+      },
+      {
+        "q": "Como mudo a forma como o app me chama?",
+        "a": "Perfil → Gênero."
+      },
+      {
+        "q": "Como mudo o horário do lembrete?",
+        "a": "Perfil → Ajustes → Lembrete."
+      },
+      {
+        "q": "Como apago todos os meus dados?",
+        "a": "Perfil → Ajustes → Apagar diário, ou simplesmente apague o app - os registros são apagados junto com ele."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "meta": {
+      "title": "Política de Privacidade do Palira",
+      "description": "O Palira não tem conta nem servidores: os registros ficam no seu iPhone, e o app envia apenas estatísticas de uso anônimas."
+    },
+    "title": "Política de Privacidade",
+    "updated": "Em vigor desde {date}",
+    "sections": [
+      {
+        "h": "Em resumo",
+        "p": [
+          "O Palira não coleta nem compartilha os seus registros. O app não tem conta nem servidores: registros e notas são armazenados apenas no seu iPhone. Para melhorar o app, recebemos estatísticas de uso anônimas por meio do AppMetrica."
+        ]
+      },
+      {
+        "h": "Quais dados existem no app",
+        "list": [
+          "<b>Registros:</b> humor, sentimentos e nuances, notas, data e hora.",
+          "<b>Configurações:</b> a forma de tratamento, o horário do lembrete, o código, se o Face ID está ativado."
+        ],
+        "p": [
+          "Esses dados são armazenados no dispositivo e não saem dele sem uma ação sua."
+        ]
+      },
+      {
+        "h": "O que não fazemos",
+        "list": [
+          "Não coletamos nem armazenamos os seus registros e notas.",
+          "Não vendemos nem compartilhamos dados com terceiros.",
+          "Não exibimos anúncios nem usamos rastreadores de publicidade."
+        ]
+      },
+      {
+        "h": "Análise de uso",
+        "p": [
+          "O app envia estatísticas anônimas ao serviço AppMetrica (YANDEX LLC): quais telas são abertas, quais ações são realizadas (por exemplo, “registro criado”), informações sobre falhas, o modelo do dispositivo e a versão do sistema.",
+          "O conteúdo dos registros, os nomes dos sentimentos, as notas e o código nunca são incluídos na análise. A localização não é coletada. Os dados não são vinculados ao seu nome nem ao seu e-mail."
+        ]
+      },
+      {
+        "h": "Face ID e código",
+        "p": [
+          "O Face ID é verificado pelo iOS. O app recebe apenas o resultado - reconhecido ou não - e não tem acesso a dados biométricos. O código é guardado no armazenamento seguro do dispositivo."
+        ]
+      },
+      {
+        "h": "Lembretes",
+        "p": [
+          "As notificações são criadas no próprio dispositivo. Elas não precisam de internet nem dos nossos servidores. Você pode desativá-las no perfil ou nos ajustes do iOS."
+        ]
+      },
+      {
+        "h": "Backups e exportação",
+        "p": [
+          "Se os backups no iCloud ou no computador estiverem ativados, os dados do app podem ser incluídos no backup. O armazenamento dele é regido pelas regras da Apple e pelas suas configurações.",
+          "A exportação cria um arquivo somente quando você solicita. Para onde enviá-lo, você decide."
+        ]
+      },
+      {
+        "h": "Exclusão de dados",
+        "p": [
+          "Apague o app ou redefina o diário, e os dados serão removidos do dispositivo. Não temos nenhuma cópia, por isso não podemos restaurá-los."
+        ]
+      },
+      {
+        "h": "Crianças",
+        "p": [
+          "Não coletamos dados pessoais de ninguém, inclusive de crianças."
+        ]
+      },
+      {
+        "h": "Solicitações de suporte",
+        "p": [
+          "Se você escrever para {email}, usamos o seu endereço e a sua mensagem apenas para responder e não os compartilhamos com terceiros."
+        ]
+      },
+      {
+        "h": "Alterações desta política",
+        "p": [
+          "Publicamos as novas versões nesta página com a data de entrada em vigor."
+        ]
+      },
+      {
+        "h": "Legislação aplicável",
+        "p": [
+          "Esta política foi elaborada em conformidade com a Lei da República do Cazaquistão “Sobre Dados Pessoais e sua Proteção”."
+        ]
+      },
+      {
+        "h": "Contato",
+        "p": [
+          "Bangert Studio, República do Cazaquistão<br>{email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Termos de Uso do Palira",
+      "description": "Termos de uso do Palira, um diário de humor para iPhone da Bangert Studio."
+    },
+    "title": "Termos de Uso",
+    "updated": "Em vigor desde {date}",
+    "sections": [
+      {
+        "h": "1. Disposições gerais",
+        "p": [
+          "Estes termos são um acordo entre você e a Bangert Studio (“nós”) sobre o uso do app Palira. Ao instalar ou usar o app, você aceita estes termos. Se não concordar, não use o app."
+        ]
+      },
+      {
+        "h": "2. O que é o Palira",
+        "p": [
+          "O Palira é um diário de humor para autorreflexão. Não é um dispositivo médico: não faz diagnósticos e não substitui a ajuda de um profissional.",
+          "Se você estiver passando por um momento difícil ou sua vida estiver em risco, procure um profissional ou o serviço de emergência local."
+        ]
+      },
+      {
+        "h": "3. Licença",
+        "p": [
+          "Concedemos a você uma licença pessoal, não exclusiva e intransferível para usar o app nos seus dispositivos Apple, de acordo com as regras da App Store."
+        ]
+      },
+      {
+        "h": "4. Seus dados",
+        "p": [
+          "Os seus registros pertencem a você e são armazenados apenas no seu dispositivo. Você é responsável pela segurança do seu dispositivo, do código e dos backups.",
+          "Um código esquecido não pode ser recuperado: o acesso só é restabelecido redefinindo o diário, o que apaga todos os registros. Mais detalhes na {privacy}."
+        ]
+      },
+      {
+        "h": "5. O que é proibido",
+        "list": [
+          "Copiar, modificar ou descompilar o app, ou tentar obter o seu código-fonte.",
+          "Distribuir, vender ou alugar o app.",
+          "Contornar os recursos de segurança.",
+          "Usar o app em violação da lei."
+        ]
+      },
+      {
+        "h": "6. Propriedade intelectual",
+        "p": [
+          "O nome, o logotipo, o design, o código e os demais materiais do app pertencem à Bangert Studio e são protegidos por lei."
+        ]
+      },
+      {
+        "h": "7. Isenção de garantias",
+        "p": [
+          "O app é fornecido “no estado em que se encontra”. Nos esforçamos para que ele funcione de forma estável, mas não garantimos a ausência de erros ou interrupções. Na medida permitida por lei, não nos responsabilizamos pela perda de dados nem por danos indiretos."
+        ]
+      },
+      {
+        "h": "8. Atualizações e encerramento",
+        "p": [
+          "Podemos atualizar o app e alterar ou remover recursos. Você pode deixar de usá-lo a qualquer momento - basta apagar o app."
+        ]
+      },
+      {
+        "h": "9. Apple",
+        "p": [
+          "Estes termos são firmados entre você e nós, e não com a Apple. A Apple não é responsável pelo app nem pelo seu suporte. A Apple e suas subsidiárias são terceiras beneficiárias destes termos e têm o direito de exigir o seu cumprimento."
+        ]
+      },
+      {
+        "h": "10. Legislação aplicável",
+        "p": [
+          "Estes termos são regidos pela legislação da República do Cazaquistão. As disputas são resolvidas por negociação e, não sendo possível, no tribunal do local da sede da Bangert Studio."
+        ]
+      },
+      {
+        "h": "11. Alterações destes termos",
+        "p": [
+          "Publicamos as novas versões nesta página com a data de entrada em vigor. Ao continuar usando o app, você aceita os termos atualizados."
+        ]
+      },
+      {
+        "h": "12. Contato",
+        "p": [
+          "Bangert Studio, República do Cazaquistão<br>{email}"
+        ]
+      }
+    ],
+    "privacyLink": "Política de Privacidade"
+  }
+}

@@ -89,19 +89,19 @@
       },
       {
         "q": "I forgot my passcode",
-        "a": "Without an account the passcode can't be recovered. On the passcode screen tap “Forgot passcode?” - the journal resets and all entries are deleted."
+        "a": "Without an account the passcode can't be recovered. On the passcode screen tap “Forgot the code?” - the journal resets and all entries are deleted."
       },
       {
         "q": "How do I change how the app addresses me?",
-        "a": "Profile → Address."
+        "a": "Profile → Pronouns."
       },
       {
         "q": "How do I change the reminder time?",
-        "a": "Profile → Reminder."
+        "a": "Profile → Settings → Reminder."
       },
       {
         "q": "How do I delete all my data?",
-        "a": "Profile → Reset journal, or just delete the app - all entries are deleted with it."
+        "a": "Profile → Settings → Reset journal, or just delete the app - all entries are deleted with it."
       }
     ]
   },

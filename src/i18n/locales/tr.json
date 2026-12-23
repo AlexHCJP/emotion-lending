@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "title": "Palira - iPhone için ruh hali günlüğü",
+    "description": "Her duygunun bir rengi var. iPhone için ruh hali günlüğü: 8 temel duygu ve tonları, ayın iki halkada. Kayıt yok, her şey telefonunda kalır."
+  },
+  "nav": {
+    "sections": "Bölümler",
+    "links": "Bağlantılar",
+    "features": "Özellikler",
+    "privacy": "Gizlilik",
+    "support": "Destek",
+    "download": "İndir"
+  },
+  "store": {
+    "small": "Hemen indir",
+    "big": "App Store",
+    "label": "App Store'dan indir"
+  },
+  "hero": {
+    "title": "Her duygunun bir rengi var",
+    "lead": "iPhone için ruh hali günlüğü. Kayıt yok, her şey telefonunda kalır.",
+    "shotHome": "Palira ana ekranı: şu an nasılsın, bu hafta, bugünün kayıtları",
+    "shotCalendar": "Takvim: her gün kendi ruh haline boyanmış"
+  },
+  "features": {
+    "title": "İçinde neler var",
+    "items": [
+      {
+        "t": "8 temel duygu",
+        "d": "Bir de tonları - istediğin kadar ince ayar",
+        "alt": "Bir duygu ve tonunu seçmek"
+      },
+      {
+        "t": "Ayın renk renk",
+        "d": "Duygular ve ruh hali iki halkada",
+        "alt": "İstatistik: duygu ve ruh hali halkaları"
+      },
+      {
+        "t": "Senin paletin",
+        "d": "En sık yaşadığın duygular",
+        "alt": "Paletinin olduğu profil"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Sadece senin",
+    "items": [
+      {
+        "t": "Hesap yok",
+        "d": "Ne e-posta ne şifre"
+      },
+      {
+        "t": "Sadece telefonunda",
+        "d": "Kayıtların hiçbir sunucuya gitmez"
+      },
+      {
+        "t": "Face ID ve parola",
+        "d": "Günlüğünü yalnızca sen açabilirsin"
+      }
+    ]
+  },
+  "final": {
+    "title": "Bugün dene"
+  },
+  "footer": {
+    "support": "Destek",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları"
+  },
+  "support": {
+    "meta": {
+      "title": "Palira Destek",
+      "description": "Bize ulaş ve iPhone için ruh hali günlüğü Palira hakkında sık sorulan soruların yanıtlarını bul."
+    },
+    "title": "Destek",
+    "lead": "Yanıt bulamadın mı? Bize yaz - birkaç gün içinde dönüyoruz.",
+    "emailLabel": "E-posta",
+    "write": "Bize yaz",
+    "mailSubject": "Palira destek",
+    "faqTitle": "SSS",
+    "faq": [
+      {
+        "q": "Kayıtlarım nerede saklanıyor?",
+        "a": "Yalnızca iPhone'unda. Hesap da sunucu da yok."
+      },
+      {
+        "q": "Günlüğümü yeni bir iPhone'a nasıl taşırım?",
+        "a": "iCloud'daki ya da bilgisayarındaki iPhone yedeğini kullan - günlüğün de onunla birlikte taşınır."
+      },
+      {
+        "q": "Parolamı unuttum",
+        "a": "Hesap olmadığı için parola kurtarılamaz. Parola ekranında “Kodu mu unuttun?” öğesine dokun - günlük sıfırlanır ve tüm kayıtlar silinir."
+      },
+      {
+        "q": "Uygulamanın bana nasıl hitap ettiğini nasıl değiştiririm?",
+        "a": "Profil → Hitap."
+      },
+      {
+        "q": "Hatırlatma saatini nasıl değiştiririm?",
+        "a": "Profil → Ayarlar → Hatırlatıcı."
+      },
+      {
+        "q": "Tüm verilerimi nasıl silerim?",
+        "a": "Profil → Ayarlar → Günlüğü sıfırla ya da uygulamayı sil - tüm kayıtlar onunla birlikte silinir."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "meta": {
+      "title": "Palira Gizlilik Politikası",
+      "description": "Palira'da hesap ve sunucu yok: kayıtlar iPhone'unda kalır, uygulama yalnızca anonim kullanım istatistikleri gönderir."
+    },
+    "title": "Gizlilik Politikası",
+    "updated": "Yürürlük tarihi: {date}",
+    "sections": [
+      {
+        "h": "Kısaca",
+        "p": [
+          "Palira kayıtlarını toplamaz ve kimseyle paylaşmaz. Uygulamada hesap ve sunucu yoktur: kayıtlar ve notlar yalnızca iPhone'unda saklanır. Uygulamayı geliştirmek için AppMetrica aracılığıyla anonim kullanım istatistikleri alırız."
+        ]
+      },
+      {
+        "h": "Uygulama hangi verileri tutar",
+        "list": [
+          "<b>Kayıtlar:</b> ruh hali, duygular ve tonları, notlar, tarih ve saat.",
+          "<b>Ayarlar:</b> uygulamanın sana nasıl hitap ettiği, hatırlatma saati, parola, Face ID'nin açık olup olmadığı."
+        ],
+        "p": [
+          "Bu veriler cihazında saklanır ve sen bir işlem yapmadıkça cihazdan çıkmaz."
+        ]
+      },
+      {
+        "h": "Neleri yapmayız",
+        "list": [
+          "Kayıtlarını veya notlarını toplamayız ve saklamayız.",
+          "Verileri satmayız ve üçüncü taraflarla paylaşmayız.",
+          "Reklam göstermeyiz ve reklam izleyicileri kullanmayız."
+        ]
+      },
+      {
+        "h": "Analitik",
+        "p": [
+          "Uygulama AppMetrica'ya (YANDEX LLC) anonim istatistikler gönderir: hangi ekranların açıldığı, hangi işlemlerin yapıldığı (örneğin “kayıt oluşturuldu”), çökme raporları, cihaz modeli ve sistem sürümü.",
+          "Kayıtların içeriği, duygular, notlar ve parola asla gönderilmez. Konum toplanmaz. Veriler adınla veya e-posta adresinle ilişkilendirilmez."
+        ]
+      },
+      {
+        "h": "Face ID ve parola",
+        "p": [
+          "Face ID doğrulamasını iOS yapar. Uygulama yalnızca sonucu - tanındı ya da tanınmadı - alır ve biyometrik verilere erişimi yoktur. Parola, cihazın güvenli depolama alanında saklanır."
+        ]
+      },
+      {
+        "h": "Hatırlatmalar",
+        "p": [
+          "Bildirimler doğrudan cihazda oluşturulur. İnternete de sunucularımıza da ihtiyaç duymazlar. Onları profilden ya da iOS ayarlarından kapatabilirsin."
+        ]
+      },
+      {
+        "h": "Yedekler ve dışa aktarma",
+        "p": [
+          "iCloud veya bilgisayar yedeklemesi açıksa, uygulama verileri yedeğe dahil edilebilir. Yedeğin saklanması Apple'ın kurallarına ve senin ayarlarına tabidir.",
+          "Dışa aktarma yalnızca sen istediğinde bir dosya oluşturur. Dosyayı nereye göndereceğine sen karar verirsin."
+        ]
+      },
+      {
+        "h": "Verilerin silinmesi",
+        "p": [
+          "Uygulamayı silersen ya da günlüğü sıfırlarsan veriler cihazdan kaldırılır. Bizde kopyası olmadığı için geri yükleyemeyiz."
+        ]
+      },
+      {
+        "h": "Çocuklar",
+        "p": [
+          "Çocuklar dahil hiç kimseden kişisel veri toplamayız."
+        ]
+      },
+      {
+        "h": "Destek talepleri",
+        "p": [
+          "{email} adresine yazarsan, e-posta adresini ve mesajını yalnızca sana yanıt vermek için kullanırız ve üçüncü taraflarla paylaşmayız."
+        ]
+      },
+      {
+        "h": "Bu politikadaki değişiklikler",
+        "p": [
+          "Yeni sürümleri yürürlük tarihleriyle birlikte bu sayfada yayımlarız."
+        ]
+      },
+      {
+        "h": "Uygulanacak hukuk",
+        "p": [
+          "Bu politika, Kazakistan Cumhuriyeti'nin “Kişisel Veriler ve Korunması Hakkında” Kanunu'na uygundur."
+        ]
+      },
+      {
+        "h": "İletişim",
+        "p": [
+          "Bangert Studio, Kazakistan Cumhuriyeti<br>{email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Palira Kullanım Koşulları",
+      "description": "Bangert Studio'nun iPhone için ruh hali günlüğü Palira'nın kullanım koşulları."
+    },
+    "title": "Kullanım Koşulları",
+    "updated": "Yürürlük tarihi: {date}",
+    "sections": [
+      {
+        "h": "1. Genel hükümler",
+        "p": [
+          "Bu koşullar, Palira uygulamasının kullanımına ilişkin olarak seninle Bangert Studio (“biz”) arasında yapılan bir sözleşmedir. Uygulamayı yükleyerek veya kullanarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan uygulamayı kullanma."
+        ]
+      },
+      {
+        "h": "2. Palira nedir",
+        "p": [
+          "Palira, öz farkındalık için bir ruh hali günlüğüdür. Tıbbi bir cihaz değildir, teşhis koymaz ve profesyonel yardımın yerini tutmaz.",
+          "Zor bir dönemden geçiyorsan veya hayatın tehlikedeyse, bir uzmana ya da bulunduğun yerdeki acil yardım hattına başvur."
+        ]
+      },
+      {
+        "h": "3. Lisans",
+        "p": [
+          "Sana, uygulamayı App Store kurallarına uygun olarak Apple cihazlarında kullanman için kişisel, münhasır olmayan ve devredilemez bir lisans veriyoruz."
+        ]
+      },
+      {
+        "h": "4. Verilerin",
+        "p": [
+          "Kayıtların sana aittir ve yalnızca cihazında saklanır. Cihazının, parolanın ve yedeklerinin güvenliğinden sen sorumlusun.",
+          "Unutulan parola kurtarılamaz: erişim yalnızca günlüğü sıfırlayarak geri kazanılır ve bu işlem tüm kayıtları siler. Ayrıntılar için {privacy} sayfasına bak."
+        ]
+      },
+      {
+        "h": "5. Neler yasak",
+        "list": [
+          "Uygulamayı kopyalamak, değiştirmek, kaynak koda dönüştürmek (decompile) veya kaynak kodunu elde etmeye çalışmak.",
+          "Uygulamayı dağıtmak, satmak veya kiralamak.",
+          "Güvenlik önlemlerini atlatmak.",
+          "Uygulamayı yasalara aykırı şekilde kullanmak."
+        ]
+      },
+      {
+        "h": "6. Fikri mülkiyet",
+        "p": [
+          "Uygulamanın adı, logosu, tasarımı, kodu ve diğer materyalleri Bangert Studio'ya aittir ve yasalarla korunmaktadır."
+        ]
+      },
+      {
+        "h": "7. Garanti verilmemesi",
+        "p": [
+          "Uygulama “olduğu gibi” sunulur. Kararlı çalışması için çaba gösteriyoruz, ancak hatasız veya kesintisiz çalışacağını garanti etmiyoruz. Yasaların izin verdiği ölçüde, veri kaybından veya dolaylı zararlardan sorumlu değiliz."
+        ]
+      },
+      {
+        "h": "8. Güncellemeler ve kullanımın sona ermesi",
+        "p": [
+          "Uygulamayı güncelleyebilir, özelliklerini değiştirebilir veya kaldırabiliriz. Uygulamayı istediğin zaman kullanmayı bırakabilirsin - silmen yeterli."
+        ]
+      },
+      {
+        "h": "9. Apple",
+        "p": [
+          "Bu koşullar Apple ile değil, seninle bizim aramızdadır. Apple, uygulamadan ve uygulamanın desteğinden sorumlu değildir. Apple ve bağlı şirketleri bu koşulların üçüncü taraf lehtarlarıdır ve bu koşulların uygulanmasını talep edebilir."
+        ]
+      },
+      {
+        "h": "10. Uygulanacak hukuk",
+        "p": [
+          "Bu koşullar Kazakistan Cumhuriyeti kanunlarına tabidir. Uyuşmazlıklar müzakere yoluyla, bu mümkün olmazsa Bangert Studio'nun bulunduğu yerdeki mahkemede çözülür."
+        ]
+      },
+      {
+        "h": "11. Bu koşullardaki değişiklikler",
+        "p": [
+          "Yeni sürümleri yürürlük tarihleriyle birlikte bu sayfada yayımlarız. Uygulamayı kullanmaya devam ederek güncellenmiş koşulları kabul etmiş olursun."
+        ]
+      },
+      {
+        "h": "12. İletişim",
+        "p": [
+          "Bangert Studio, Kazakistan Cumhuriyeti<br>{email}"
+        ]
+      }
+    ],
+    "privacyLink": "Gizlilik Politikası"
+  }
+}
