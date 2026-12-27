@@ -30,6 +30,7 @@ const anchor = (id: string) => (page ? `${home}#${id}` : `#${id}`);
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="yandex-verification" content="793939239b9c29e9" />
+    <meta name="msvalidate.01" content="5379340A4808321C1C66A5A2CD070716" />
     <link rel="canonical" href={canonical} />
     {LOCALES.map((alt) => <link rel="alternate" hreflang={alt} href={site + pathFor(alt, page)} />)}
     <link rel="alternate" hreflang="x-default" href={site + pathFor(DEFAULT_LOCALE, page)} />
