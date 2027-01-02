@@ -116,7 +116,7 @@
       {
         "h": "Em resumo",
         "p": [
-          "O Palira não coleta nem compartilha os seus registros. O app não tem conta nem servidores: registros e notas são armazenados apenas no seu iPhone. Para melhorar o app, recebemos estatísticas de uso anônimas por meio do AppMetrica."
+          "O Palira não coleta nem compartilha os seus registros. O app não tem conta nem servidores: registros e notas são armazenados apenas no seu iPhone. Para melhorar o app, recebemos estatísticas de uso anônimas por meio do AppMetrica, do Amplitude e da Meta."
         ]
       },
       {
@@ -140,7 +140,7 @@
       {
         "h": "Análise de uso",
         "p": [
-          "O app envia estatísticas anônimas ao serviço AppMetrica (YANDEX LLC): quais telas são abertas, quais ações são realizadas (por exemplo, “registro criado”), informações sobre falhas, o modelo do dispositivo e a versão do sistema.",
+          "O app envia estatísticas anônimas aos serviços AppMetrica (YANDEX LLC), Amplitude (Amplitude, Inc.) e Meta (Meta Platforms, Inc.): quais telas são abertas, quais ações são realizadas (por exemplo, “registro criado”), informações sobre falhas, o modelo do dispositivo e a versão do sistema.",
           "O conteúdo dos registros, os nomes dos sentimentos, as notas e o código nunca são incluídos na análise. A localização não é coletada. Os dados não são vinculados ao seu nome nem ao seu e-mail."
         ]
       },

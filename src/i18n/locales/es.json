@@ -116,7 +116,7 @@
       {
         "h": "En resumen",
         "p": [
-          "Palira no recopila ni comparte tus entradas. La app no tiene cuenta ni servidores: las entradas y las notas se guardan solo en tu iPhone. Para mejorar la app recibimos estadísticas de uso anónimas a través de AppMetrica."
+          "Palira no recopila ni comparte tus entradas. La app no tiene cuenta ni servidores: las entradas y las notas se guardan solo en tu iPhone. Para mejorar la app recibimos estadísticas de uso anónimas a través de AppMetrica, Amplitude y Meta."
         ]
       },
       {
@@ -140,7 +140,7 @@
       {
         "h": "Analítica",
         "p": [
-          "La app envía estadísticas anónimas a AppMetrica (YANDEX LLC): qué pantallas se abren, qué acciones se realizan (por ejemplo, “entrada creada”), informes de fallos, el modelo del dispositivo y la versión del sistema.",
+          "La app envía estadísticas anónimas a AppMetrica (YANDEX LLC), Amplitude (Amplitude, Inc.) y Meta (Meta Platforms, Inc.): qué pantallas se abren, qué acciones se realizan (por ejemplo, “entrada creada”), informes de fallos, el modelo del dispositivo y la versión del sistema.",
           "Nunca se incluyen el contenido de las entradas, las emociones, las notas ni el código. No se recopila la ubicación. Los datos no se vinculan a tu nombre ni a tu correo electrónico."
         ]
       },

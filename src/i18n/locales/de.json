@@ -116,7 +116,7 @@
       {
         "h": "Kurz gesagt",
         "p": [
-          "Palira erhebt deine Einträge nicht und gibt sie nicht weiter. Die App hat kein Konto und keine Server: Einträge und Notizen werden ausschließlich auf deinem iPhone gespeichert. Um die App zu verbessern, erhalten wir über AppMetrica anonyme Nutzungsstatistiken."
+          "Palira erhebt deine Einträge nicht und gibt sie nicht weiter. Die App hat kein Konto und keine Server: Einträge und Notizen werden ausschließlich auf deinem iPhone gespeichert. Um die App zu verbessern, erhalten wir über AppMetrica, Amplitude und Meta anonyme Nutzungsstatistiken."
         ]
       },
       {
@@ -140,7 +140,7 @@
       {
         "h": "Analyse",
         "p": [
-          "Die App sendet anonyme Statistiken an AppMetrica (YANDEX LLC): welche Bildschirme geöffnet werden, welche Aktionen ausgeführt werden (zum Beispiel „Eintrag erstellt“), Absturzberichte, Gerätemodell und Systemversion.",
+          "Die App sendet anonyme Statistiken an AppMetrica (YANDEX LLC), Amplitude (Amplitude, Inc.) und Meta (Meta Platforms, Inc.): welche Bildschirme geöffnet werden, welche Aktionen ausgeführt werden (zum Beispiel „Eintrag erstellt“), Absturzberichte, Gerätemodell und Systemversion.",
           "Inhalte von Einträgen, Gefühle, Notizen und der Code werden niemals übermittelt. Standortdaten werden nicht erhoben. Die Daten werden nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft."
         ]
       },

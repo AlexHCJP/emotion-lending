@@ -116,7 +116,7 @@
       {
         "h": "Kısaca",
         "p": [
-          "Palira kayıtlarını toplamaz ve kimseyle paylaşmaz. Uygulamada hesap ve sunucu yoktur: kayıtlar ve notlar yalnızca iPhone'unda saklanır. Uygulamayı geliştirmek için AppMetrica aracılığıyla anonim kullanım istatistikleri alırız."
+          "Palira kayıtlarını toplamaz ve kimseyle paylaşmaz. Uygulamada hesap ve sunucu yoktur: kayıtlar ve notlar yalnızca iPhone'unda saklanır. Uygulamayı geliştirmek için AppMetrica, Amplitude ve Meta aracılığıyla anonim kullanım istatistikleri alırız."
         ]
       },
       {
@@ -140,7 +140,7 @@
       {
         "h": "Analitik",
         "p": [
-          "Uygulama AppMetrica'ya (YANDEX LLC) anonim istatistikler gönderir: hangi ekranların açıldığı, hangi işlemlerin yapıldığı (örneğin “kayıt oluşturuldu”), çökme raporları, cihaz modeli ve sistem sürümü.",
+          "Uygulama AppMetrica (YANDEX LLC), Amplitude (Amplitude, Inc.) ve Meta'ya (Meta Platforms, Inc.) anonim istatistikler gönderir: hangi ekranların açıldığı, hangi işlemlerin yapıldığı (örneğin “kayıt oluşturuldu”), çökme raporları, cihaz modeli ve sistem sürümü.",
           "Kayıtların içeriği, duygular, notlar ve parola asla gönderilmez. Konum toplanmaz. Veriler adınla veya e-posta adresinle ilişkilendirilmez."
         ]
       },

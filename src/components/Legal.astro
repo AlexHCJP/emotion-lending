@@ -14,7 +14,7 @@ const all = messagesFor(locale);
 const m = page === '/privacy' ? all.privacyPolicy : all.terms;
 
 /** Date of the current wording; bump it whenever the text changes. */
-const UPDATED = new Date(2026, 11, 7);
+const UPDATED = page === '/privacy' ? new Date(2027, 0, 2) : new Date(2026, 11, 7);
 const updated = m.updated.replace('{date}', formatDate(locale, UPDATED, { dateStyle: 'long' }));
 
 const rich = (text: string) => text

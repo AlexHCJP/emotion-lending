@@ -116,7 +116,7 @@
       {
         "h": "En bref",
         "p": [
-          "Palira ne collecte ni ne transmet vos entrées. L'app n'a ni compte ni serveurs : les entrées et les notes sont stockées uniquement sur votre iPhone. Pour améliorer l'app, nous recevons des statistiques d'utilisation anonymes via AppMetrica."
+          "Palira ne collecte ni ne transmet vos entrées. L'app n'a ni compte ni serveurs : les entrées et les notes sont stockées uniquement sur votre iPhone. Pour améliorer l'app, nous recevons des statistiques d'utilisation anonymes via AppMetrica, Amplitude et Meta."
         ]
       },
       {
@@ -140,7 +140,7 @@
       {
         "h": "Statistiques",
         "p": [
-          "L'app envoie des statistiques anonymes à AppMetrica (YANDEX LLC) : écrans ouverts, actions effectuées (par exemple « entrée créée »), rapports de plantage, modèle de l'appareil et version du système.",
+          "L'app envoie des statistiques anonymes à AppMetrica (YANDEX LLC), Amplitude (Amplitude, Inc.) et Meta (Meta Platforms, Inc.) : écrans ouverts, actions effectuées (par exemple « entrée créée »), rapports de plantage, modèle de l'appareil et version du système.",
           "Le contenu des entrées, les émotions, les notes et le code n'y figurent jamais. La localisation n'est pas collectée. Les données ne sont liées ni à votre nom ni à votre e-mail."
         ]
       },
